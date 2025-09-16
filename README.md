@@ -21,7 +21,7 @@
 
 ---
 
-# UX Accessibility Adapter Chrome Extension
+# PL_WebAssist: UX Accessibility Adapter Chrome Extension
 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
