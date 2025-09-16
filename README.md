@@ -21,7 +21,7 @@
 
 ---
 
-# UX Accessibility Adapter Chrome Extension
+# PL_WebAssist: UX Accessibility Adapter Chrome Extension
 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -65,7 +65,7 @@ If you use this software in your research, please cite the paper:
 ```
 ## Features
 
-- **15+ UX Profiles**: Support for various accessibility needs including low vision, color blindness, motion sensitivity, reading disorders, and more
+- **45 UX Profiles**: Support for various accessibility needs including low vision, color blindness, motion sensitivity, reading disorders, and more
 - **Real-time Adaptations**: Instantly apply CSS and JavaScript modifications to improve accessibility
 - **AI-Powered Analysis**: Uses OpenRouter API with GPT-4 to analyze pages and generate custom adaptations
 - **Side Panel Interface**: Easy-to-use control panel for selecting profiles and viewing metrics
