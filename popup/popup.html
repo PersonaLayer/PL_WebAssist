@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UX Accessibility Adapter</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <header class="popup-header">
+            <h1>🎯PersonaLayer Web Assist</h1>
+            <div class="status-badge" id="statusBadge">Ready</div>
+        </header>
+
+        <main class="popup-main">
+            <!-- Quick Actions -->
+            <section class="quick-actions">
+                <button id="openSidePanelBtn" class="action-btn primary">
+                    📋 Open Side Panel
+                </button>
+                <button id="quickToggleBtn" class="action-btn secondary" disabled>
+                    ⚡ Quick Toggle
+                </button>
+            </section>
+
+            <!-- Current Profile -->
+            <section class="current-profile" id="currentProfileSection" style="display: none;">
+                <h3>Active Profile</h3>
+                <div class="profile-card">
+                    <div class="profile-name" id="currentProfileName">None</div>
+                    <div class="profile-category" id="currentProfileCategory"></div>
+                </div>
+            </section>
+
+            <!-- Quick Settings -->
+            <section class="quick-settings">
+                <h3>Quick Settings</h3>
+                <div class="setting-item">
+                    <label class="setting-label">
+                        <input type="checkbox" id="adaptationEnabledCheck">
+                        <span class="checkmark"></span>
+                        Enable Adaptations
+                    </label>
+                </div>
+                <div class="setting-item">
+                    <label class="setting-label">
+                        <input type="checkbox" id="evaluationEnabledCheck">
+                        <span class="checkmark"></span>
+                        Show Evaluation
+                    </label>
+                </div>
+            </section>
+
+            <!-- API Key Status -->
+            <section class="api-status">
+                <h3>API Status</h3>
+                <div class="status-item">
+                    <span class="status-label">OpenRouter API:</span>
+                    <span class="status-value" id="apiStatus">Checking...</span>
+                </div>
+                <button id="configureApiBtn" class="action-btn secondary small">
+                    ⚙️ Configure
+                </button>
+            </section>
+
+            <!-- Quick Stats -->
+            <section class="quick-stats" id="quickStatsSection" style="display: none;">
+                <h3>Quick Stats</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-value" id="totalCost">$0.00</div>
+                        <div class="stat-label">Total Cost</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="analysisCount">0</div>
+                        <div class="stat-label">Analyses</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="popup-footer">
+            <div class="footer-links">
+                <a href="#" id="helpLink">Help</a>
+                <a href="#" id="settingsLink">Settings</a>
+                <a href="#" id="aboutLink">About</a>
+            </div>
+        </footer>
+
+        <!-- API Key Modal -->
+        <div class="modal" id="apiKeyModal" style="display: none;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Configure OpenRouter API Key</h3>
+                    <button class="modal-close" id="modalCloseBtn">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <p>Enter your OpenRouter API key to enable AI-powered adaptations:</p>
+                    <input type="password" id="apiKeyInput" placeholder="sk-or-..." class="api-key-input">
+                    <div class="modal-info">
+                        <p><strong>Get your API key:</strong></p>
+                        <ol>
+                            <li>Visit <a href="https://openrouter.ai" target="_blank">openrouter.ai</a></li>
+                            <li>Sign up or log in</li>
+                            <li>Go to API Keys section</li>
+                            <li>Create a new key</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button id="saveApiKeyBtn" class="action-btn primary">Save</button>
+                    <button id="cancelApiKeyBtn" class="action-btn secondary">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

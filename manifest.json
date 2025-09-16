@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "PersonaLayer Web Assistant",
+  "version": "1.0.0",
+  "description": "AI-powered web accessibility adapter that personalizes websites based on UX profiles",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "sidePanel",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "UX Accessibility Adapter"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/*", "lib/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

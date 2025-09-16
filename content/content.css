@@ -1,0 +1,240 @@
+/**
+ * Content CSS for UX Accessibility Adapter
+ * Base styles and adaptation utilities
+ */
+
+/* Extension identification marker */
+html[data-ux-adapter] {
+    /* Marker to identify pages with the extension active */
+}
+
+/* Focus improvements for all pages */
+*:focus {
+    outline: 2px solid #0066cc !important;
+    outline-offset: 1px !important;
+}
+
+/* Ensure minimum touch target sizes */
+a, button, input, select, textarea, [role="button"], [role="link"] {
+    min-height: 44px !important;
+    min-width: 44px !important;
+}
+
+/* Skip link improvements */
+.skip-link {
+    position: absolute !important;
+    top: -40px !important;
+    left: 6px !important;
+    background: #000 !important;
+    color: #fff !important;
+    padding: 8px !important;
+    text-decoration: none !important;
+    z-index: 100000 !important;
+}
+
+.skip-link:focus {
+    top: 6px !important;
+}
+
+/* High contrast mode utilities */
+@media (prefers-contrast: high) {
+    * {
+        border-color: #000 !important;
+    }
+    
+    a {
+        text-decoration: underline !important;
+        font-weight: bold !important;
+    }
+}
+
+/* Reduced motion utilities */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Dark mode utilities */
+@media (prefers-color-scheme: dark) {
+    /* Let the page handle its own dark mode */
+}
+
+/* Adaptation overlay styles */
+.ux-adapter-overlay {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    pointer-events: none !important;
+    z-index: 999999 !important;
+}
+
+/* Adaptation notification */
+.ux-adapter-notification {
+    position: fixed !important;
+    top: 20px !important;
+    right: 20px !important;
+    background: #667eea !important;
+    color: white !important;
+    padding: 12px 16px !important;
+    border-radius: 6px !important;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+    z-index: 1000000 !important;
+    animation: ux-adapter-slide-in 0.3s ease-out !important;
+}
+
+@keyframes ux-adapter-slide-in {
+    from {
+        transform: translateX(100%) !important;
+        opacity: 0 !important;
+    }
+    to {
+        transform: translateX(0) !important;
+        opacity: 1 !important;
+    }
+}
+
+/* Adaptation indicator */
+.ux-adapter-indicator {
+    position: fixed !important;
+    bottom: 20px !important;
+    right: 20px !important;
+    width: 12px !important;
+    height: 12px !important;
+    background: #4ade80 !important;
+    border-radius: 50% !important;
+    z-index: 1000000 !important;
+    animation: ux-adapter-pulse 2s infinite !important;
+}
+
+@keyframes ux-adapter-pulse {
+    0%, 100% {
+        opacity: 1 !important;
+        transform: scale(1) !important;
+    }
+    50% {
+        opacity: 0.5 !important;
+        transform: scale(1.1) !important;
+    }
+}
+
+/* Utility classes for adaptations */
+.ux-adapter-hidden {
+    display: none !important;
+}
+
+.ux-adapter-large-text {
+    font-size: 150% !important;
+    line-height: 1.6 !important;
+}
+
+.ux-adapter-high-contrast {
+    background: #000 !important;
+    color: #fff !important;
+    border-color: #fff !important;
+}
+
+.ux-adapter-no-animation {
+    animation: none !important;
+    transition: none !important;
+}
+
+.ux-adapter-focus-enhanced *:focus {
+    outline: 3px solid #ff6b35 !important;
+    outline-offset: 2px !important;
+    background: rgba(255, 107, 53, 0.1) !important;
+}
+
+/* Dyslexia-friendly font loading */
+@font-face {
+    font-family: 'OpenDyslexic';
+    src: url('https://cdn.jsdelivr.net/npm/opendyslexic@1.0.3/OpenDyslexic-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.ux-adapter-dyslexic-font {
+    font-family: 'OpenDyslexic', 'Comic Sans MS', sans-serif !important;
+    letter-spacing: 0.1em !important;
+    word-spacing: 0.2em !important;
+    line-height: 1.8 !important;
+}
+
+/* Screen reader only content */
+.ux-adapter-sr-only {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
+/* Adaptation-specific overrides */
+.ux-adapter-low-vision * {
+    font-size: 150% !important;
+    line-height: 1.6 !important;
+}
+
+.ux-adapter-low-vision a,
+.ux-adapter-low-vision button,
+.ux-adapter-low-vision input,
+.ux-adapter-low-vision select {
+    min-height: 44px !important;
+    padding: 8px 12px !important;
+}
+
+.ux-adapter-color-blind a {
+    text-decoration: underline !important;
+    font-weight: bold !important;
+}
+
+.ux-adapter-color-blind button,
+.ux-adapter-color-blind .button {
+    border: 2px solid #000 !important;
+}
+
+.ux-adapter-dark-mode * {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border-color: #444 !important;
+}
+
+.ux-adapter-dark-mode a {
+    color: #66b3ff !important;
+}
+
+.ux-adapter-dark-mode img,
+.ux-adapter-dark-mode video {
+    filter: brightness(0.8) !important;
+}
+
+.ux-adapter-motion-safe *,
+.ux-adapter-motion-safe *::before,
+.ux-adapter-motion-safe *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+}
+
+/* Print styles */
+@media print {
+    .ux-adapter-notification,
+    .ux-adapter-indicator,
+    .ux-adapter-overlay {
+        display: none !important;
+    }
+}
