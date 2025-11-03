@@ -40,28 +40,8 @@ AI-powered web accessibility adapter that personalizes websites based on UX prof
 
 This tool is part of the following research work:  
 
-**“title”**  
-[arXiv:xxx](xxx)  
+Coming Soon
 
----
-
-## 👩‍💻 Authors
-
-- First Author (University / Lab) – 
-- Second Author (University / Lab) – 
-- Third Author (University / Lab) – 
-
-## 📚 Citation
-
-If you use this software in your research, please cite the paper:
-
-```bibtex
-@article{xxxxx,
-  title={xxx},
-  author={First Author and Second Author and Third Author},
-  journal={arXiv preprint arXiv:xxx.xxx},
-  year={2025}
-}
 ```
 ## Features
 
@@ -99,31 +79,11 @@ If you use this software in your research, please cite the paper:
 4. Click "Analyze Page" to apply AI-generated adaptations
 
 ### UX Profiles Available
-
 #### 🔍 Visual Accessibility
-- **Low Vision**: Magnification, bold fonts, enhanced focus indicators
-- **Color Blindness**: Color-safe palettes, patterns, labels
-- **Dark Environment User**: Dark mode, reduced brightness
-- **Photophobia**: Low-brightness themes, soft backgrounds
-
 #### 🖱️ Motor & Navigation Support
-- **Reduced Dexterity**: Large buttons, keyboard navigation
-- **Touchscreen Optimization**: Touch-friendly interfaces
-
 #### 🧠 Cognitive & Neurodivergent UX
-- **High Cognitive Load Sensitivity**: Simplified layouts, progressive disclosure
-- **Neurodivergent (Autism, ADHD)**: Predictable structure, no autoplay
-- **Reading Disorders (Dyslexia)**: Dyslexia-friendly fonts, spacing
-- **Motion Sensitivity**: Disabled animations and transitions
-- **Attention/Anxiety Issues**: Reduced clutter, calming design
-
 #### 🎯 Personalization-Oriented
-- **Minimalist UX Seeker**: Clean, focused experience
-- **Power User**: Keyboard shortcuts, advanced tools
-
 #### 🧠 Behavioral & Emotional UX
-- **Impatient User**: Fast loading, instant feedback
-- **Anxious User**: Confirmation dialogs, undo options
 
 ## Technical Details
 
@@ -280,4 +240,5 @@ For issues and questions:
 
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=PersonaLayer.PL_WebAssist&style=for-the-badge&color=00d4ff" alt="Visitors">
+
 </div>
