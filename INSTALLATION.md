@@ -1,91 +1,32 @@
-# Installation Instructions
+# Installation
 
-## Loading the Extension in Chrome
+## Requirements
 
-1. **Open Chrome Extensions Page**
-   - Go to `chrome://extensions/` in your Chrome browser
-   - Or click the three dots menu More tools Extensions
+- Google Chrome 116 or later
+- An OpenRouter API key (starts with `sk-or-`), from [openrouter.ai](https://openrouter.ai). Requests are billed to your OpenRouter account.
 
-2. **Enable Developer Mode**
-   - Toggle "Developer mode" switch in the top right corner
+## Load the extension
 
-3. **Load the Extension**
-   - Click "Load unpacked" button
-   - Navigate to and select the `chrome-extension` folder
-   - The extension should now appear in your extensions list
+1. Download or clone this repository.
+2. Go to `chrome://extensions`.
+3. Turn on **Developer mode** (top right).
+4. Click **Load unpacked** and select this folder, the one that contains `manifest.json`.
+5. The extension appears as **PersonaLayer Web Assistant**. To pin it, open the puzzle-piece menu in the toolbar and click the pin next to it.
 
-4. **Pin the Extension (Optional)**
-   - Click the puzzle piece icon in the Chrome toolbar
-   - Find "UX Accessibility Adapter" and click the pin icon
+## First-time setup
 
-## First Time Setup
+1. Click the extension's toolbar icon and choose **Open Side Panel** in the popup.
+2. Under **API Configuration**, paste your key and click **Save Key**. **Test Key** sends one short request to `openai/gpt-4o-mini` to check the key.
+3. Choose a model in the **Model** list or keep the default, `openai/gpt-4o`. The model must accept images, because each request includes a screenshot.
 
-1. **Open Side Panel**
-   - Click the extension icon in the toolbar
-   - Click "Open Side Panel"
-   - The side panel will open on the right side of your browser
+The key can also be saved from the popup with **Configure**. Either way it is stored in Chrome sync storage as plain text.
 
-2. **Configure API Key**
-   - In the side panel, find the "API Configuration" section
-   - Get an API key from [openrouter.ai](https://openrouter.ai)
-   - Enter your API key (starts with `sk-or-`) in the input field
-   - Click "Save Key" to save your configuration
-   - Optionally click "Test Key" to verify it works
+Before you use the extension, read the [privacy note](README.md#privacy). While **Enable Adaptation** is on, every page you load is sent to the model.
 
-## Quick Start
+## Updating
 
-1. **Select a UX Profile**
-   - In the side panel, choose a profile from the dropdown
-   - Examples: "Low Vision", "Color Blindness", "Motion Sensitivity"
+After you pull new code or edit a file, click the reload icon on the extension's card in `chrome://extensions`, then reload the tabs you want to adapt.
 
-2. **Enable Adaptations**
-   - Toggle "Enable Adaptations" switch
+## Next steps
 
-3. **Analyze a Page**
-   - Navigate to any website
-   - Click "Analyze Page" button
-   - Wait for AI analysis to complete
-   - View the applied adaptations and metrics
-
-## Troubleshooting
-
-### Extension Won't Load
-- Make sure you selected the correct `chrome-extension` folder
-- Check that all files are present in the folder
-- Try refreshing the extensions page
-- If you see "Service worker registration failed", click "Errors" to see details
-- For service worker errors, try disabling and re-enabling the extension
-
-### API Key Issues
-- Ensure your API key starts with `sk-or-`
-- Check that you have credits in your OpenRouter account
-- Verify the key is correctly entered (no extra spaces)
-
-### Adaptations Not Working
-- Make sure a UX profile is selected
-- Check that "Enable Adaptations" is turned on
-- Try refreshing the webpage
-- Check browser console for any errors
-
-### Side Panel Not Opening
-- Make sure you're using Chrome version 114 or later
-- Try clicking the extension icon and selecting "Open Side Panel"
-- Refresh the current tab and try again
-
-## Features Overview
-
-- **15 UX Profiles**: Choose from various accessibility needs
-- **AI Analysis**: Get personalized adaptations for any website
-- **Real-time Metrics**: See accessibility scores and improvements
-- **Cost Tracking**: Monitor your API usage
-- **Export Reports**: Save detailed analysis reports
-
-## Support
-
-If you encounter issues:
-1. Check the browser console for error messages
-2. Verify your API key is working
-3. Try disabling and re-enabling the extension
-4. Reload the extension from the extensions page
-
-The extension is now ready to use! Start by selecting a UX profile and analyzing your first webpage.
+See [QUICK_START.md](QUICK_START.md) for a first run and [TROUBLESHOOTING.md](TROUBLESHOOTING.md) if something does not work.
