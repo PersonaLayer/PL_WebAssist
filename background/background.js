@@ -106,7 +106,7 @@ class BackgroundService {
                 return;
             }
 
-            console.log(`🔄 Auto-applying adaptations for profile: ${result.selectedProfile} on ${tab.url}`);
+            console.log(`Auto-applying adaptations for profile: ${result.selectedProfile} on ${tab.url}`);
 
             // Load the profile data
             let profile;
@@ -145,7 +145,7 @@ class BackgroundService {
                     profile: profile
                 });
 
-                console.log(`✅ Auto-applied ${profile.name} adaptations to ${tab.url}`);
+                console.log(`Auto-applied ${profile.name} adaptations to ${tab.url}`);
 
             } catch (contentScriptError) {
                 // Content script not available, try to inject it first
@@ -171,7 +171,7 @@ class BackgroundService {
                         profile: profile
                     });
 
-                    console.log(`✅ Auto-applied ${profile.name} adaptations to ${tab.url} (after injection)`);
+                    console.log(`Auto-applied ${profile.name} adaptations to ${tab.url} (after injection)`);
 
                 } catch (injectionError) {
                     console.error('Failed to inject content script and apply adaptations:', injectionError);
@@ -265,30 +265,30 @@ class BackgroundService {
             
             // Log LLM communication if enabled
             if (this.llmLoggingEnabled) {
-                console.group('🔍 LLM COMMUNICATION LOG');
-                console.log('📋 PROFILE SELECTED:', profile.name);
-                console.log('🌐 PAGE URL:', pageInfo.url);
-                console.log('📄 PAGE HTML LENGTH:', pageInfo.html?.length || 0);
-                console.log('📸 SCREENSHOT LENGTH:', screenshot?.length || 0);
-                console.log('⚙️ PROFILE DETAILS:', {
+                console.group('LLM COMMUNICATION LOG');
+                console.log('PROFILE SELECTED:', profile.name);
+                console.log('PAGE URL:', pageInfo.url);
+                console.log('PAGE HTML LENGTH:', pageInfo.html?.length || 0);
+                console.log('SCREENSHOT LENGTH:', screenshot?.length || 0);
+                console.log('PROFILE DETAILS:', {
                     name: profile.name,
                     category: profile.category,
                     description: profile.description,
                     recommended_actions: profile.recommended_actions
                 });
-                console.log('🚀 SENDING REQUEST TO LLM...');
+                console.log('SENDING REQUEST TO LLM...');
 
                 // Also log to page console for visibility
                 await chrome.scripting.executeScript({
                     target: { tabId: sender.tab.id },
                     func: (profileName, url, htmlLength, screenshotLength, profileDetails) => {
-                        console.group('🔍 PersonaLayer_WebAssist - LLM COMMUNICATION LOG');
-                        console.log('📋 PROFILE SELECTED:', profileName);
-                        console.log('🌐 PAGE URL:', url);
-                        console.log('📄 PAGE HTML LENGTH:', htmlLength);
-                        console.log('📸 SCREENSHOT LENGTH:', screenshotLength);
-                        console.log('⚙️ PROFILE DETAILS:', profileDetails);
-                        console.log('🚀 SENDING REQUEST TO LLM...');
+                        console.group('PersonaLayer_WebAssist - LLM COMMUNICATION LOG');
+                        console.log('PROFILE SELECTED:', profileName);
+                        console.log('PAGE URL:', url);
+                        console.log('PAGE HTML LENGTH:', htmlLength);
+                        console.log('SCREENSHOT LENGTH:', screenshotLength);
+                        console.log('PROFILE DETAILS:', profileDetails);
+                        console.log('SENDING REQUEST TO LLM...');
                     },
                     args: [
                         profile.name,
@@ -322,9 +322,9 @@ class BackgroundService {
             
             // Log LLM response if enabled
             if (this.llmLoggingEnabled) {
-                console.log('✅ LLM RESPONSE RECEIVED:', adaptationResult);
-                console.log('💰 REQUEST COST:', adaptationResult.metrics?.cost || 'Unknown');
-                console.log('🔤 TOKENS USED:', {
+                console.log('LLM RESPONSE RECEIVED:', adaptationResult);
+                console.log('REQUEST COST:', adaptationResult.metrics?.cost || 'Unknown');
+                console.log('TOKENS USED:', {
                     prompt: adaptationResult.metrics?.prompt_tokens || 0,
                     completion: adaptationResult.metrics?.completion_tokens || 0,
                     total: adaptationResult.metrics?.total_tokens || 0
@@ -335,11 +335,11 @@ class BackgroundService {
                 await chrome.scripting.executeScript({
                     target: { tabId: sender.tab.id },
                     func: (result, cost, tokens) => {
-                        console.log('✅ LLM RESPONSE RECEIVED:', result);
-                        console.log('💰 REQUEST COST:', cost);
-                        console.log('🔤 TOKENS USED:', tokens);
-                        console.log('📝 GENERATED CSS:', result.css ? 'Yes' : 'No');
-                        console.log('⚡ GENERATED JS:', result.js ? 'Yes' : 'No');
+                        console.log('LLM RESPONSE RECEIVED:', result);
+                        console.log('REQUEST COST:', cost);
+                        console.log('TOKENS USED:', tokens);
+                        console.log('GENERATED CSS:', result.css ? 'Yes' : 'No');
+                        console.log('GENERATED JS:', result.js ? 'Yes' : 'No');
                         console.groupEnd();
                     },
                     args: [
@@ -464,7 +464,7 @@ class BackgroundService {
         try {
             const { enabled } = message;
             this.llmLoggingEnabled = enabled;
-            console.log(`🔍 LLM Logging ${enabled ? 'ENABLED' : 'DISABLED'} in background script`);
+            console.log(`LLM Logging ${enabled ? 'ENABLED' : 'DISABLED'} in background script`);
             sendResponse({ success: true });
         } catch (error) {
             sendResponse({ success: false, error: error.message });
@@ -476,7 +476,7 @@ class BackgroundService {
             const { model } = message;
             if (this.llmClient) {
                 this.llmClient.defaultModel = model;
-                console.log(`🤖 Selected model updated to: ${model}`);
+                console.log(`Selected model updated to: ${model}`);
             }
             sendResponse({ success: true });
         } catch (error) {

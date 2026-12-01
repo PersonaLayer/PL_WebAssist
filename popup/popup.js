@@ -158,10 +158,10 @@ class PopupController {
         button.disabled = !hasProfile;
         
         if (hasProfile) {
-            button.textContent = isEnabled ? '⚡ Disable Adaptation' : '⚡ Enable Adaptation';
+            button.textContent = isEnabled ? 'Disable Adaptation' : 'Enable Adaptation';
             button.className = isEnabled ? 'action-btn secondary' : 'action-btn primary';
         } else {
-            button.textContent = '⚡ Quick Toggle';
+            button.textContent = 'Quick Toggle';
             button.className = 'action-btn secondary';
         }
     }
@@ -312,7 +312,7 @@ Features:
 • AI-powered analysis and evaluation
 • Side panel interface for easy control
 
-Created with ❤️ for better web accessibility.`);
+Created with for better web accessibility.`);
     }
 
     showTemporaryMessage(message, type = 'info') {

@@ -102,7 +102,7 @@ class ContentScriptController {
                     }
                 });
                 
-                console.log(`✅ Successfully applied ${response.adaptations.length} adaptations for ${profile.name}`);
+                console.log(`Successfully applied ${response.adaptations.length} adaptations for ${profile.name}`);
             } else {
                 throw new Error(response.error || 'Failed to generate adaptations');
             }

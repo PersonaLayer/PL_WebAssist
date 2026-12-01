@@ -1,7 +1,7 @@
 
 <div align="center">
   <a href="https://github.com/acefdeveloper/PersonaLayer/stargazers"><img src="https://img.shields.io/github/stars/acefdeveloper/PersonaLayer?color=00d9ff&style=for-the-badge&logo=star&logoColor=white&labelColor=1a1a2e" alt="Stars"/></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4ecdc4?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=1a1a2e" alt="License"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-4ecdc4?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=1a1a2e" alt="License"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Chrome_Extension-Coming_Soon-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1a2e" alt="Chrome Web Store"/></a>
 </div>
 
@@ -24,7 +24,7 @@
 # PL_WebAssist: UX Accessibility Adapter Chrome Extension
 
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Extension-Coming_Soon-blue?logo=googlechrome)](#)
 [![GitHub stars](https://img.shields.io/github/stars/acefdeveloper/PersonaLayer?style=social)](https://github.com/acefdeveloper/PersonaLayer/stargazers)
 [![GitHub issues](https://img.shields.io/github/issues/acefdeveloper/PersonaLayer)](https://github.com/acefdeveloper/PersonaLayer/issues)
@@ -36,7 +36,7 @@
 AI-powered web accessibility adapter that personalizes websites based on UX profiles.
 
 
-## 📄 Research Paper
+## Research Paper
 
 This tool is part of the following research work:  
 
@@ -79,11 +79,11 @@ Coming Soon
 4. Click "Analyze Page" to apply AI-generated adaptations
 
 ### UX Profiles Available
-#### 🔍 Visual Accessibility
-#### 🖱️ Motor & Navigation Support
-#### 🧠 Cognitive & Neurodivergent UX
-#### 🎯 Personalization-Oriented
-#### 🧠 Behavioral & Emotional UX
+#### Visual Accessibility
+#### Motor & Navigation Support
+#### Cognitive & Neurodivergent UX
+#### Personalization-Oriented
+#### Behavioral & Emotional UX
 
 ## Technical Details
 
@@ -123,7 +123,7 @@ chrome-extension/
 ### API Integration
 
 The extension uses the OpenRouter API to access various LLM models:
-- **Default Model**: GPT-4o-mini for cost efficiency
+- **Default Model**: openai/gpt-4o (changeable in the side panel)
 - **Analysis Types**: Bot detection, metrics analysis, adaptation generation, visual comparison
 - **Cost Tracking**: Real-time monitoring of API usage costs
 
@@ -198,7 +198,7 @@ You can modify the prompts in `lib/llm-client.js` to customize adaptation behavi
 
 ## License
 
-MIT License - see LICENSE file for details
+Apache License 2.0 - see the LICENSE file for details
 
 ## Support
 
@@ -217,14 +217,14 @@ For issues and questions:
 - Cost tracking
 - Evaluation metrics
 
-## 📊 Project & Contributor Stats
+## Project & Contributor Stats
 
 ![Repo Stars](https://img.shields.io/github/stars/acefdeveloper/PersonaLayer?style=for-the-badge)
 ![Repo Forks](https://img.shields.io/github/forks/acefdeveloper/PersonaLayer?style=for-the-badge)
 ![Repo Issues](https://img.shields.io/github/issues/acefdeveloper/PersonaLayer?style=for-the-badge)
 ![Repo PRs](https://img.shields.io/github/issues-pr/acefdeveloper/PersonaLayer?style=for-the-badge)
 
-## ⭐ Star History
+## Star History
 
 <div align="center">
 

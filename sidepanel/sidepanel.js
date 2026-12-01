@@ -276,7 +276,7 @@ class SidePanelController {
                 // Initialize Chrome Nano if available
                 if (window.ai && window.ai.languageModel) {
                     this.llmClient = new ChromeNanoClient();
-                    this.updateApiStatus('🧪 Chrome Built-in Nano enabled (Experimental)', 'success');
+                    this.updateApiStatus('Chrome Built-in Nano enabled (Experimental)', 'success');
                     // Disable OpenRouter controls
                     document.getElementById('modelSelect').disabled = true;
                     document.getElementById('apiKeyInput').disabled = true;
@@ -397,9 +397,9 @@ class SidePanelController {
         });
 
         if (enabled) {
-            console.log('🔍 LLM Communication Logging ENABLED - All LLM requests and responses will be logged to console');
+            console.log('LLM Communication Logging ENABLED - All LLM requests and responses will be logged to console');
         } else {
-            console.log('🔍 LLM Communication Logging DISABLED');
+            console.log('LLM Communication Logging DISABLED');
         }
     }
 
@@ -430,7 +430,7 @@ class SidePanelController {
                     return;
                 }
 
-                this.updateApiStatus('🧪 Chrome Built-in Nano enabled (Experimental)', 'success');
+                this.updateApiStatus('Chrome Built-in Nano enabled (Experimental)', 'success');
                 
                 // Disable OpenRouter model selection when Nano is enabled
                 document.getElementById('modelSelect').disabled = true;
@@ -442,7 +442,7 @@ class SidePanelController {
                 this.llmClient = new ChromeNanoClient();
                 this.updateAnalyzeButton();
 
-                console.log('🧪 Chrome Built-in Nano ENABLED - Using local AI model');
+                console.log('Chrome Built-in Nano ENABLED - Using local AI model');
 
             } catch (error) {
                 console.error('Failed to initialize Chrome AI:', error);
@@ -469,7 +469,7 @@ class SidePanelController {
             }
             
             this.updateAnalyzeButton();
-            console.log('🧪 Chrome Built-in Nano DISABLED - Switched back to OpenRouter');
+            console.log('Chrome Built-in Nano DISABLED - Switched back to OpenRouter');
         }
     }
 
@@ -507,11 +507,11 @@ class SidePanelController {
         button.disabled = !canAnalyze;
         
         if (this.isAnalyzing) {
-            button.textContent = '🔄 Analyzing...';
+            button.textContent = 'Analyzing...';
         } else if (!this.llmClient) {
-            button.textContent = '🔑 Configure API Key First';
+            button.textContent = 'Configure API Key First';
         } else {
-            button.textContent = '🔍 Analyze Page';
+            button.textContent = 'Analyze Page';
         }
     }
 
@@ -916,10 +916,10 @@ class SidePanelController {
 
         if (apiKeyInput.type === 'password') {
             apiKeyInput.type = 'text';
-            toggleBtn.textContent = '🙈';
+            toggleBtn.textContent = '';
         } else {
             apiKeyInput.type = 'password';
-            toggleBtn.textContent = '👁️';
+            toggleBtn.textContent = '';
         }
     }
 
@@ -1063,7 +1063,7 @@ class SidePanelController {
         ];
 
         const popularGroup = document.createElement('optgroup');
-        popularGroup.label = '🌟 Popular Models';
+        popularGroup.label = 'Popular Models';
         
         popularModels.forEach(modelId => {
             const model = models.find(m => m.id === modelId);
@@ -1350,7 +1350,7 @@ class SidePanelController {
         const textarea = document.getElementById('customInstructionsInput');
         if (textarea && !textarea.value) {
             textarea.placeholder =
-                '⚠️ Voice input is not available in Chrome extension sidepanels.\n\n' +
+                'Voice input is not available in Chrome extension sidepanels.\n\n' +
                 'Please type your accessibility requirements directly.\n\n' +
                 'Examples:\n' +
                 '• "Increase font size to 150% and add more spacing"\n' +
@@ -1382,7 +1382,7 @@ class SidePanelController {
             const currentValue = textarea.value;
             if (!currentValue) {
                 textarea.placeholder =
-                    '⚠️ Voice input is not available in Chrome extension sidepanels due to security restrictions.\n\n' +
+                    'Voice input is not available in Chrome extension sidepanels due to security restrictions.\n\n' +
                     'Please type your accessibility requirements directly.\n\n' +
                     'Examples:\n' +
                     '• "Make text 200% larger with high contrast"\n' +

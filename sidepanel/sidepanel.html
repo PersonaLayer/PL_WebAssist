@@ -9,7 +9,7 @@
 <body>
     <div class="container">
         <header class="header">
-            <h1>🎯 PersonaLayer Web Assist</h1>
+            <h1>PersonaLayer Web Assist</h1>
             <div class="status-indicator" id="statusIndicator">
                 <span class="status-dot"></span>
                 <span class="status-text">Ready</span>
@@ -19,13 +19,13 @@
         <main class="main-content">
             <!-- API Key Configuration -->
             <section class="api-config-section" id="apiConfigSection">
-                <h2>🔑 API Configuration</h2>
+                <h2>API Configuration</h2>
                 <div class="api-config">
                     <div class="input-group">
                         <label for="apiKeyInput">OpenRouter API Key:</label>
                         <div class="api-key-container">
                             <input type="password" id="apiKeyInput" placeholder="sk-or-..." class="api-key-input">
-                            <button id="toggleApiKeyVisibility" class="toggle-visibility-btn" type="button">👁️</button>
+                            <button id="toggleApiKeyVisibility" class="toggle-visibility-btn" type="button"></button>
                         </div>
                     </div>
                     <div class="input-group">
@@ -33,22 +33,22 @@
                         <select id="modelSelect" class="model-select">
                             <option value="">Loading models...</option>
                         </select>
-                        <button id="refreshModelsButton" class="action-button secondary">🔄 Refresh</button>
+                        <button id="refreshModelsButton" class="action-button secondary">Refresh</button>
                     </div>
                     <div class="input-group experimental">
                         <label class="toggle-switch">
                             <input type="checkbox" id="chromeNanoToggle">
                             <span class="slider"></span>
-                            <span class="toggle-label">🧪 Use Chrome Built-in Nano (Experimental)</span>
+                            <span class="toggle-label">Use Chrome Built-in Nano (Experimental)</span>
                         </label>
                         <div class="experimental-note">
                             <small>Uses Chrome's built-in Gemini Nano model instead of OpenRouter. Requires Chrome 127+ with AI features enabled.</small>
                         </div>
                     </div>
                     <div class="api-actions">
-                        <button id="saveApiKeyButton" class="action-button">💾 Save Key</button>
-                        <button id="testApiKeyButton" class="action-button secondary">🧪 Test Key</button>
-                        <button id="applyChangesButton" class="action-button">⚡ Apply Changes</button>
+                        <button id="saveApiKeyButton" class="action-button">Save Key</button>
+                        <button id="testApiKeyButton" class="action-button secondary">Test Key</button>
+                        <button id="applyChangesButton" class="action-button">Apply Changes</button>
                     </div>
                     <div class="api-status" id="apiStatus">
                         <span class="api-status-text">No API key configured</span>
@@ -79,7 +79,7 @@
                     <label class="toggle-switch">
                         <input type="checkbox" id="customModeToggle">
                         <span class="slider"></span>
-                        <span class="toggle-label">🎯 Custom Instructions Mode</span>
+                        <span class="toggle-label">Custom Instructions Mode</span>
                     </label>
                 </div>
                 <div class="custom-instructions-container" id="customInstructionsContainer" style="display: none;">
@@ -100,12 +100,12 @@
                                 <span class="sr-only">Microphone</span>
                             </button>
                             <button id="applyCustomInstructionsButton" class="action-button" title="Apply custom adaptations" aria-label="Apply custom adaptations">
-                                ✨ Apply
+                                Apply
                             </button>
                         </div>
                     </div>
                     <div class="custom-mode-info">
-                        <small>💡 Describe your needs in natural language. The AI will generate appropriate adaptations.</small>
+                        <small>Describe your needs in natural language. The AI will generate appropriate adaptations.</small>
                     </div>
                 </div>
             </section>
@@ -135,7 +135,7 @@
                     </label>
                 </div>
                 <button id="analyzeButton" class="action-button" disabled>
-                    🔍 Analyze Page
+                    Analyze Page
                 </button>
             </section>
 
@@ -186,7 +186,7 @@
                     <!-- Report content will be populated here -->
                 </div>
                 <button id="exportReportButton" class="action-button secondary">
-                    📄 Export Report
+                    Export Report
                 </button>
             </section>
         </main>

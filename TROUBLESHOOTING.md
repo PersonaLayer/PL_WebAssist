@@ -12,7 +12,7 @@
 1. **Reload the Extension**
    - Go to `chrome://extensions/`
    - Find "UX Accessibility Adapter"
-   - Click the refresh icon (↻)
+   - Click the refresh icon ()
    - This reloads the background script with the fixes
 
 2. **Re-save Your API Key**
@@ -49,7 +49,7 @@
 - [ ] "Enable Adaptation" toggle is ON
 
 #### In Background Script Console
-To access: `chrome://extensions/` → UX Accessibility Adapter → "Inspect views: service worker"
+To access: `chrome://extensions/` UX Accessibility Adapter "Inspect views: service worker"
 
 Check for:
 - [ ] "LLM client initialized" message
@@ -83,18 +83,18 @@ Check for:
 
 1. **Setup Phase**
    ```
-   Open Side Panel → Enter API Key → Save → Test (✓)
+   Open Side Panel Enter API Key Save Test ()
    ```
 
 2. **Profile Selection**
    ```
-   Select "Low Vision" → Enable Adaptation (ON)
+   Select "Low Vision" Enable Adaptation (ON)
    ```
 
 3. **Navigate & Apply**
    ```
-   Go to wikipedia.org → Wait for page load
-   → Adaptations auto-apply (or click Apply Changes)
+   Go to wikipedia.org Wait for page load
+   Adaptations auto-apply (or click Apply Changes)
    ```
 
 4. **Expected Result**

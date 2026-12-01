@@ -1,10 +1,9 @@
-# PL_WebAssist - Quick Start Guide 🚀
-
+# PL_WebAssist - Quick Start Guide 
 ## 3-Minute Setup
 
 ### 1️⃣ Install Extension (30 seconds)
 ```
-1. Open Chrome → chrome://extensions/
+1. Open Chrome chrome://extensions/
 2. Enable "Developer mode" (top right)
 3. Click "Load unpacked"
 4. Select the ModularV2/chrome-extension folder
@@ -38,27 +37,27 @@
 
 ## Top 5 Most Popular Profiles
 
-### 👁️ Low Vision
+### Low Vision
 **For:** Users with reduced visual acuity  
 **What it does:** Increases font sizes, adds contrast, enhances focus indicators  
 **Try it on:** News websites, documentation sites
 
-### 🌙 Dark Environment User  
+### Dark Environment User  
 **For:** Night browsing, eye strain reduction  
 **What it does:** Applies dark mode, reduces brightness  
 **Try it on:** Any bright website
 
-### 📖 Reading Disorders (Dyslexia)
+### Reading Disorders (Dyslexia)
 **For:** Users with dyslexia or reading difficulties  
 **What it does:** Changes fonts, increases spacing, improves readability  
 **Try it on:** Text-heavy sites, articles, blogs
 
-### 🎯 Minimalist UX Seeker
+### Minimalist UX Seeker
 **For:** Users who prefer clean, focused interfaces  
 **What it does:** Removes ads, carousels, distractions  
 **Try it on:** E-commerce sites, social media
 
-### ⚡ Impatient User
+### Impatient User
 **For:** Users who want speed and efficiency  
 **What it does:** Disables animations, provides instant feedback  
 **Try it on:** Any slow or animated website
@@ -67,13 +66,13 @@
 
 ## Quick Tips
 
-### 💡 Pro Tips
+### Pro Tips
 - **Auto-Apply**: Keep adaptation enabled to auto-apply to all new pages
 - **Quick Toggle**: Use the popup for fast on/off switching
 - **Cost Saving**: Use GPT-4o-mini model for 30x lower costs
 - **Free Option**: Try Chrome Nano (experimental) for free local processing
 
-### ⚠️ Common Issues & Fixes
+### Common Issues & Fixes
 
 **Nothing happening?**
 - Check adaptation toggle is ON
@@ -120,7 +119,7 @@
 ## Keyboard Shortcuts
 
 Currently no global shortcuts. Use:
-- Click extension icon → Quick popup
+- Click extension icon Quick popup
 - Click "Open Side Panel" for full controls
 
 ---
@@ -145,11 +144,11 @@ Currently no global shortcuts. Use:
 ## Need Help?
 
 ### Quick Checks:
-1. ✅ Extension installed (icon in toolbar)
-2. ✅ API key saved (green status)
-3. ✅ Profile selected (shows in panel)
-4. ✅ Adaptation enabled (toggle ON)
-5. ✅ Page refreshed after changes
+1. Extension installed (icon in toolbar)
+2. API key saved (green status)
+3. Profile selected (shows in panel)
+4. Adaptation enabled (toggle ON)
+5. Page refreshed after changes
 
 ### Debug Mode:
 1. Enable "LLM Logging" in panel
@@ -158,7 +157,7 @@ Currently no global shortcuts. Use:
 
 ---
 
-## 🎉 You're Ready!
+## You're Ready!
 
 Select a profile and start browsing with personalized accessibility!
 

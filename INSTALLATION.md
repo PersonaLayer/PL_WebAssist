@@ -4,7 +4,7 @@
 
 1. **Open Chrome Extensions Page**
    - Go to `chrome://extensions/` in your Chrome browser
-   - Or click the three dots menu → More tools → Extensions
+   - Or click the three dots menu More tools Extensions
 
 2. **Enable Developer Mode**
    - Toggle "Developer mode" switch in the top right corner
@@ -26,11 +26,11 @@
    - The side panel will open on the right side of your browser
 
 2. **Configure API Key**
-   - In the side panel, find the "🔑 API Configuration" section
+   - In the side panel, find the "API Configuration" section
    - Get an API key from [openrouter.ai](https://openrouter.ai)
    - Enter your API key (starts with `sk-or-`) in the input field
-   - Click "💾 Save Key" to save your configuration
-   - Optionally click "🧪 Test Key" to verify it works
+   - Click "Save Key" to save your configuration
+   - Optionally click "Test Key" to verify it works
 
 ## Quick Start
 

@@ -3,7 +3,7 @@
     {
       "id": "VP01",
       "name": "Low Vision",
-      "category": "🔍 Visual Accessibility",
+      "category": "Visual Accessibility",
       "description": "Needs magnification, bold fonts",
       "recommended_actions": "Zoom in, bold text, increase spacing",
       "implementation_feasibility": "Easy",
@@ -15,7 +15,7 @@
     {
       "id": "VP02",
       "name": "Color Blindness",
-      "category": "🔍 Visual Accessibility",
+      "category": "Visual Accessibility",
       "description": "Difficulty distinguishing red/green, etc.",
       "recommended_actions": "Apply color-safe palettes, add labels, patterns",
       "implementation_feasibility": "Easy",
@@ -27,7 +27,7 @@
     {
       "id": "VP03",
       "name": "Dark Environment User",
-      "category": "🔍 Visual Accessibility",
+      "category": "Visual Accessibility",
       "description": "Eyestrain in bright UIs at night",
       "recommended_actions": "Dark mode, reduce white backgrounds, dim input fields",
       "implementation_feasibility": "Easy",
@@ -39,7 +39,7 @@
     {
       "id": "VP04",
       "name": "Photophobia (Light Sensitivity)",
-      "category": "🔍 Visual Accessibility",
+      "category": "Visual Accessibility",
       "description": "Sensitive to bright light",
       "recommended_actions": "Use low-brightness themes, soft background tones",
       "implementation_feasibility": "Easy",
@@ -51,7 +51,7 @@
     {
       "id": "VP05",
       "name": "Alt Text Reader",
-      "category": "🔍 Visual Accessibility",
+      "category": "Visual Accessibility",
       "description": "User benefits from seeing image alt text easily",
       "recommended_actions": "Show alt text on hover or focus",
       "implementation_feasibility": "Easy",
@@ -63,7 +63,7 @@
     {
       "id": "DP01",
       "name": "Reduced Dexterity",
-      "category": "🖱️ Motor & Navigation Support",
+      "category": "Motor & Navigation Support",
       "description": "Limited fine motor control",
       "recommended_actions": "Large buttons, minimal scroll, keyboard navigation",
       "implementation_feasibility": "Easy",
@@ -75,7 +75,7 @@
     {
       "id": "DP02",
       "name": "Keyboard-Only Navigator",
-      "category": "🖱️ Motor & Navigation Support",
+      "category": "Motor & Navigation Support",
       "description": "User navigates using only the keyboard",
       "recommended_actions": "Ensure tab/enter navigation works across all elements",
       "implementation_feasibility": "Easy",
@@ -87,7 +87,7 @@
     {
       "id": "DP03",
       "name": "Visible Focus Tracker",
-      "category": "🖱️ Motor & Navigation Support",
+      "category": "Motor & Navigation Support",
       "description": "User needs to clearly see where focus is while tabbing",
       "recommended_actions": "Add focus outlines, highlight focused elements",
       "implementation_feasibility": "Easy",
@@ -99,7 +99,7 @@
     {
       "id": "TP01",
       "name": "Touchscreen Optimization",
-      "category": "🖱️ Motor & Navigation Support",
+      "category": "Motor & Navigation Support",
       "description": "Touch-first users (mobile/tablet)",
       "recommended_actions": "Larger click areas, reduced hover-reliance",
       "implementation_feasibility": "Easy",
@@ -111,7 +111,7 @@
     {
       "id": "CP01",
       "name": "High Cognitive Load Sensitivity",
-      "category": "🧠 Cognitive & Neurodivergent UX",
+      "category": "Cognitive & Neurodivergent UX",
       "description": "Difficulty with complex layouts",
       "recommended_actions": "Simplified layout, progressive disclosure, remove distractions",
       "implementation_feasibility": "Easy",
@@ -123,7 +123,7 @@
     {
       "id": "CP02",
       "name": "No Time Constraints",
-      "category": "🧠 Cognitive & Neurodivergent UX",
+      "category": "Cognitive & Neurodivergent UX",
       "description": "User needs extended time for actions",
       "recommended_actions": "Disable or lengthen form/input timeouts",
       "implementation_feasibility": "Partially",
@@ -135,7 +135,7 @@
     {
       "id": "CP03",
       "name": "Guided Helper Mode",
-      "category": "🧠 Cognitive & Neurodivergent UX",
+      "category": "Cognitive & Neurodivergent UX",
       "description": "User benefits from instructional help and guidance",
       "recommended_actions": "Add contextual help, inline tooltips, onboarding hints",
       "implementation_feasibility": "Easy",
@@ -147,7 +147,7 @@
     {
       "id": "CP04",
       "name": "Simplified Language Mode",
-      "category": "🧠 Cognitive & Neurodivergent UX",
+      "category": "Cognitive & Neurodivergent UX",
       "description": "User prefers plain or simplified reading level",
       "recommended_actions": "Simplify UI content, use short words/sentences",
       "implementation_feasibility": "Easy",
@@ -159,7 +159,7 @@
     {
       "id": "ND01",
       "name": "Neurodivergent (e.g., Autism, ADHD)",
-      "category": "🧠 Cognitive & Neurodivergent UX",
+      "category": "Cognitive & Neurodivergent UX",
       "description": "Needs predictability, minimal surprises",
       "recommended_actions": "Consistent structure, no autoplay, customizable visuals",
       "implementation_feasibility": "Easy",
@@ -171,7 +171,7 @@
     {
       "id": "RP01",
       "name": "Reading Disorders (e.g., Dyslexia)",
-      "category": "🧠 Cognitive & Neurodivergent UX",
+      "category": "Cognitive & Neurodivergent UX",
       "description": "Hard to read long text or confusing fonts",
       "recommended_actions": "Use dyslexia-friendly fonts, wider letter spacing, clean structure",
       "implementation_feasibility": "Easy",
@@ -183,7 +183,7 @@
     {
       "id": "MP01",
       "name": "Motion Sensitivity",
-      "category": "🧠 Cognitive & Neurodivergent UX",
+      "category": "Cognitive & Neurodivergent UX",
       "description": "Sensitive to animation, parallax, or motion blur",
       "recommended_actions": "Disable transitions, simplify scroll effects",
       "implementation_feasibility": "Easy",
@@ -195,7 +195,7 @@
     {
       "id": "AP01",
       "name": "Attention or Anxiety Issues",
-      "category": "🧠 Cognitive & Neurodivergent UX",
+      "category": "Cognitive & Neurodivergent UX",
       "description": "Easily overwhelmed by clutter",
       "recommended_actions": "Remove pop-ups, remove visual overload, use white space intentionally",
       "implementation_feasibility": "Easy",
@@ -207,7 +207,7 @@
     {
       "id": "EX01",
       "name": "Explanation Clarity Seeker",
-      "category": "🧠 Cognitive & Neurodivergent UX",
+      "category": "Cognitive & Neurodivergent UX",
       "description": "User relies on clarity and justification in explanations",
       "recommended_actions": "Improve transparency, provide visual reasoning and step-by-step breakdowns",
       "implementation_feasibility": "Easy",
@@ -219,7 +219,7 @@
     {
       "id": "LV01",
       "name": "Language Variance User",
-      "category": "🧠 Advanced Cognitive",
+      "category": "Advanced Cognitive",
       "description": "Users mixing two languages or using non-standard regional terms",
       "recommended_actions": "Smart translation fallback, flexible language model, transliteration",
       "implementation_feasibility": "Easy",
@@ -231,7 +231,7 @@
     {
       "id": "HE01",
       "name": "Visual Notifications",
-      "category": "🔊 Hearing & Media Accessibility",
+      "category": "Hearing & Media Accessibility",
       "description": "User prefers visual alerts over audio notifications",
       "recommended_actions": "Replace sound cues with on-screen messages",
       "implementation_feasibility": "Easy",
@@ -243,7 +243,7 @@
     {
       "id": "HE02",
       "name": "Captions & Transcripts",
-      "category": "🔊 Hearing & Media Accessibility",
+      "category": "Hearing & Media Accessibility",
       "description": "User requires captions or transcripts for multimedia",
       "recommended_actions": "Prompt for captions, display transcript when available",
       "implementation_feasibility": "Partially",
@@ -255,7 +255,7 @@
     {
       "id": "VA01",
       "name": "Voice-Only User",
-      "category": "🤖 Input Style",
+      "category": "Input Style",
       "description": "Uses voice assistants or speech-only input",
       "recommended_actions": "ARIA labels, voice instructions, audio feedback",
       "implementation_feasibility": "Easy",
@@ -267,7 +267,7 @@
     {
       "id": "GS01",
       "name": "No Autoplay Media",
-      "category": "🛡️ General Safety",
+      "category": "General Safety",
       "description": "User wants control over media playback",
       "recommended_actions": "Block or pause auto-playing videos, carousels",
       "implementation_feasibility": "Easy",
@@ -279,7 +279,7 @@
     {
       "id": "GS02",
       "name": "Seizure-Safe Mode",
-      "category": "🛡️ General Safety",
+      "category": "General Safety",
       "description": "User is sensitive to flashing or high motion visuals",
       "recommended_actions": "Block fast transitions, remove flashing effects",
       "implementation_feasibility": "Easy",
@@ -291,7 +291,7 @@
     {
       "id": "PZ01",
       "name": "Minimalist UX Seeker",
-      "category": "🎯 Personalization-Oriented Profiles",
+      "category": "Personalization-Oriented Profiles",
       "description": "Likes a clean, focused experience",
       "recommended_actions": "Remove ads, disable carousels, use minimal design",
       "implementation_feasibility": "Easy",
@@ -303,7 +303,7 @@
     {
       "id": "PZ02",
       "name": "Power User",
-      "category": "🎯 Personalization-Oriented Profiles",
+      "category": "Personalization-Oriented Profiles",
       "description": "Needs keyboard shortcuts, bulk actions, quick nav",
       "recommended_actions": "Show advanced tools, enable shortcuts",
       "implementation_feasibility": "Easy",
@@ -315,7 +315,7 @@
     {
       "id": "PZ03",
       "name": "Multitasker",
-      "category": "🎯 Personalization-Oriented Profiles",
+      "category": "Personalization-Oriented Profiles",
       "description": "Works across tabs, windows, or multiple workflows",
       "recommended_actions": "Keep panels docked, support split views",
       "implementation_feasibility": "Easy",
@@ -327,7 +327,7 @@
     {
       "id": "PZ04",
       "name": "Visual Design Aesthetic Lover",
-      "category": "🎯 Personalization-Oriented Profiles",
+      "category": "Personalization-Oriented Profiles",
       "description": "Cares about typography, color palettes, smooth animations",
       "recommended_actions": "Enable theming, enable transitions, refined spacing",
       "implementation_feasibility": "Easy",
@@ -339,7 +339,7 @@
     {
       "id": "PZ05",
       "name": "Speed Prioritizer",
-      "category": "🎯 Personalization-Oriented Profiles",
+      "category": "Personalization-Oriented Profiles",
       "description": "Prefers instant actions, low-latency UIs",
       "recommended_actions": "Disable animations, preload content, reduce loading screens",
       "implementation_feasibility": "Easy",
@@ -351,7 +351,7 @@
     {
       "id": "PZ06",
       "name": "Offline-Slow Internet Mode",
-      "category": "🎯 Personalization-Oriented Profiles",
+      "category": "Personalization-Oriented Profiles",
       "description": "Wants lightweight UI",
       "recommended_actions": "Remove heavy images/scripts, preload essentials",
       "implementation_feasibility": "Easy",
@@ -363,7 +363,7 @@
     {
       "id": "PZ07",
       "name": "Personalized Language User",
-      "category": "🎯 Personalization-Oriented Profiles",
+      "category": "Personalization-Oriented Profiles",
       "description": "Needs UI in native/preferred language",
       "recommended_actions": "Auto-localize text, labels, alt tags",
       "implementation_feasibility": "Easy",
@@ -375,7 +375,7 @@
     {
       "id": "PZ08",
       "name": "Left-handed User",
-      "category": "🎯 Personalization-Oriented Profiles",
+      "category": "Personalization-Oriented Profiles",
       "description": "Prefers reversed button alignment",
       "recommended_actions": "Flip layout, adjust gesture direction",
       "implementation_feasibility": "Easy",
@@ -387,7 +387,7 @@
     {
       "id": "BE01",
       "name": "Impatient User",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "Gets annoyed by slow-loading pages, transitions, or unclear flows",
       "recommended_actions": "Skip animations, show instant feedback, prioritize speed, inline validation",
       "implementation_feasibility": "Easy",
@@ -399,7 +399,7 @@
     {
       "id": "BE02",
       "name": "Perfectionist",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "Notices small design flaws, inconsistencies, and misalignments",
       "recommended_actions": "Clean layout, pixel-perfect alignment, no UI glitches",
       "implementation_feasibility": "Easy",
@@ -411,7 +411,7 @@
     {
       "id": "BE03",
       "name": "Anxious User",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "Overthinks each step, hesitates on forms or irreversible actions",
       "recommended_actions": "Confirmation dialogs, undo options, calming feedback",
       "implementation_feasibility": "Easy",
@@ -423,7 +423,7 @@
     {
       "id": "BE04",
       "name": "Curious Explorer",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "Likes to click, dig, and discover new things",
       "recommended_actions": "Encourage exploration, show what's clickable, breadcrumbs",
       "implementation_feasibility": "Easy",
@@ -435,7 +435,7 @@
     {
       "id": "BE05",
       "name": "Rager-Frustrated Easily",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "Gets mad quickly when something doesn't work",
       "recommended_actions": "Clear error messages, prevent dead ends, offer \"panic button\" refresh",
       "implementation_feasibility": "Easy",
@@ -447,7 +447,7 @@
     {
       "id": "BE06",
       "name": "Passive Scroller",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "Scrolls endlessly but doesn't take action",
       "recommended_actions": "Highlight CTAs, anchor menus, interruptive recommendations",
       "implementation_feasibility": "Easy",
@@ -459,7 +459,7 @@
     {
       "id": "BE07",
       "name": "Goal-Oriented Sprinter",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "Opens browser just to complete one task fast",
       "recommended_actions": "One-tap access to recent actions, skip homepage fluff",
       "implementation_feasibility": "Easy",
@@ -471,7 +471,7 @@
     {
       "id": "BE08",
       "name": "Casual Multitasker",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "Leaves tabs open, switches tasks, forgets where they were",
       "recommended_actions": "Save context, auto-restore state, progress bars",
       "implementation_feasibility": "Easy",
@@ -483,7 +483,7 @@
     {
       "id": "BE09",
       "name": "Error-Aware User",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "User hesitates or fears making errors in forms",
       "recommended_actions": "Offer confirmation, undo, validation prompts",
       "implementation_feasibility": "Easy",
@@ -495,7 +495,7 @@
     {
       "id": "BE10",
       "name": "Delayed Reactor",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "Doesn't notice UI feedback unless it's obvious",
       "recommended_actions": "Bigger transitions, confirmation badges, subtle audio cue",
       "implementation_feasibility": "Easy",
@@ -507,7 +507,7 @@
     {
       "id": "BE11",
       "name": "Confidence-Limited User",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "User struggles with self-trust in decision making",
       "recommended_actions": "Provide confidence ratings, examples, highlight trustworthy content",
       "implementation_feasibility": "Easy",
@@ -519,7 +519,7 @@
     {
       "id": "BE12",
       "name": "Temporal Confidence Variability",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "User is unsure when evaluations change over time or feel unstable",
       "recommended_actions": "Show update timestamps, explain what changed and why",
       "implementation_feasibility": "Easy",
@@ -531,7 +531,7 @@
     {
       "id": "EX02",
       "name": "Collaborative Analyzer",
-      "category": "🧠 Behavioral & Emotional UX",
+      "category": "Behavioral & Emotional UX",
       "description": "User benefits from combining human + AI perspectives",
       "recommended_actions": "Display multiple viewpoints, offer comparisons or toggles",
       "implementation_feasibility": "Easy",

@@ -31,7 +31,7 @@ PL_WebAssist is a Chrome extension that provides real-time web accessibility ada
 ## Usage
 
 ### Basic Workflow
-1. **Open Side Panel**: Click extension icon → "Open Side Panel"
+1. **Open Side Panel**: Click extension icon "Open Side Panel"
 2. **Select Profile**: Choose from 45 UX profiles in dropdown
 3. **Enable Adaptation**: Toggle "Enable Adaptation" switch
 4. **Browse**: Navigate to any website - adaptations apply automatically
@@ -44,20 +44,20 @@ PL_WebAssist is a Chrome extension that provides real-time web accessibility ada
 
 ## UX Profiles Categories
 
-### 🔍 Visual Accessibility (5 profiles)
+### Visual Accessibility (5 profiles)
 - **Low Vision**: Magnification, bold fonts, enhanced focus
 - **Color Blindness**: Color-safe palettes, patterns, labels
 - **Dark Environment User**: Dark mode, reduced brightness
 - **Photophobia**: Low-brightness themes, soft backgrounds
 - **Alt Text Reader**: Shows alt text on hover/focus
 
-### 🖱️ Motor & Navigation Support (4 profiles)
+### Motor & Navigation Support (4 profiles)
 - **Reduced Dexterity**: Large buttons, minimal scroll
 - **Keyboard-Only Navigator**: Tab/enter navigation
 - **Visible Focus Tracker**: Clear focus indicators
 - **Touchscreen Optimization**: Touch-friendly interfaces
 
-### 🧠 Cognitive & Neurodivergent UX (10 profiles)
+### Cognitive & Neurodivergent UX (10 profiles)
 - **High Cognitive Load Sensitivity**: Simplified layouts
 - **Neurodivergent (Autism, ADHD)**: Predictable structure
 - **Reading Disorders (Dyslexia)**: Dyslexia-friendly fonts
@@ -65,14 +65,14 @@ PL_WebAssist is a Chrome extension that provides real-time web accessibility ada
 - **Attention/Anxiety Issues**: Reduced clutter
 - And more...
 
-### 🎯 Personalization-Oriented (8 profiles)
+### Personalization-Oriented (8 profiles)
 - **Minimalist UX Seeker**: Clean, focused experience
 - **Power User**: Keyboard shortcuts, advanced tools
 - **Speed Prioritizer**: Instant actions, no animations
 - **Visual Design Aesthetic Lover**: Enhanced aesthetics
 - And more...
 
-### 🧠 Behavioral & Emotional UX (13 profiles)
+### Behavioral & Emotional UX (13 profiles)
 - **Impatient User**: Skip animations, instant feedback
 - **Anxious User**: Confirmation dialogs, undo options
 - **Curious Explorer**: Enhanced discoverability
@@ -80,9 +80,9 @@ PL_WebAssist is a Chrome extension that provides real-time web accessibility ada
 - And more...
 
 ### Other Categories
-- 🔊 **Hearing & Media Accessibility** (2 profiles)
-- 🤖 **Input Style** (1 profile)
-- 🛡️ **General Safety** (2 profiles)
+- **Hearing & Media Accessibility** (2 profiles)
+- **Input Style** (1 profile)
+- **General Safety** (2 profiles)
 
 ## Advanced Features
 
@@ -234,7 +234,7 @@ This extension is part of the PersonaLayer research project for profile-informed
 ## Version History
 
 ### v1.0.0 (Current)
-- 45 UX profiles across 9 categories
+- 45 UX profiles across 8 categories
 - OpenRouter API integration
 - Chrome Nano experimental support
 - Side panel interface
