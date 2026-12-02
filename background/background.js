@@ -492,14 +492,14 @@ class BackgroundService {
             console.log(`Injecting JS adaptation via background script: ${description}`);
             
             // Use chrome.scripting API to inject JavaScript directly
-            // This bypasses CSP restrictions completely by executing in the main world
+            // Run the persona adaptation in the page's main world through chrome.scripting (pages whose CSP forbids 'unsafe-eval' will block new Function)
             await chrome.scripting.executeScript({
                 target: { tabId },
-                world: 'MAIN', // Execute in main world to bypass CSP
+                world: 'MAIN', // the page's own JavaScript context
                 func: (code, desc) => {
                     try {
                         console.log('Executing UX adaptation JS:', desc);
-                        // Use Function constructor instead of eval to avoid CSP issues
+                        // Run the generated adaptation code (subject to the page's CSP, like eval)
                         const adaptationFunction = new Function(code);
                         adaptationFunction();
                         console.log('Successfully executed UX adaptation JS:', desc);

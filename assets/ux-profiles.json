@@ -106,7 +106,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "CP01",
@@ -166,7 +166,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "RP01",
@@ -178,7 +178,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "MP01",
@@ -226,7 +226,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "HE01",
@@ -262,7 +262,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "GS01",
@@ -298,7 +298,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Cognitive",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "PZ02",
@@ -310,7 +310,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Cognitive",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "PZ03",
@@ -322,7 +322,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Cognitive",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "PZ04",
@@ -334,7 +334,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Cognitive",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "PZ05",
@@ -358,7 +358,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Cognitive",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "PZ07",
@@ -370,7 +370,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Cognitive",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "PZ08",
@@ -382,7 +382,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Motor",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "BE01",
@@ -394,7 +394,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "BE02",
@@ -406,7 +406,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "BE03",
@@ -418,7 +418,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "BE04",
@@ -430,7 +430,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "BE05",
@@ -442,7 +442,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "BE06",
@@ -454,7 +454,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "BE07",
@@ -466,7 +466,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "BE08",
@@ -478,7 +478,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "BE09",
@@ -502,7 +502,7 @@
       "related_to_wcag": false,
       "accessibility_category": "Other",
       "wcag_group": "Non-WCAG",
-      "origin": "Exploratory (Assistant + Ethan)"
+      "origin": "Exploratory (ChatGPT-4o and the author)"
     },
     {
       "id": "BE11",
