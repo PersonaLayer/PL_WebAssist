@@ -83,13 +83,14 @@ Apache License 2.0. See [LICENSE](LICENSE).
 
 ## Citation
 
-To cite PersonaLayer, please use the dissertation.
+To cite PersonaLayer, please use the [dissertation](https://hanyang.dcollection.net/srch/srchDetail/200001007231?localeParam=en).
 
 ```bibtex
 @phdthesis{aksu2026dissertation,
   author = {Aksu, Emirhan},
   title  = {The Use of Artificial Intelligence in Web Interface Evaluation and Adaptation for Personalized Web Experiences},
   school = {Hanyang University},
-  year   = {2026}
+  year   = {2026},
+  url    = {https://hanyang.dcollection.net/srch/srchDetail/200001007231}
 }
 ```
