@@ -4,6 +4,8 @@ PL_WebAssist is the Chrome extension of the [PersonaLayer](https://github.com/Pe
 
 The extension is a research prototype. It is not on the Chrome Web Store, so you load it from a local copy of this repository. The companion benchmarking tool is [PL_WebEval](https://github.com/PersonaLayer/PL_WebEval).
 
+Project website: [personalayer.org](https://personalayer.org/)
+
 ## What it does
 
 - **Persona adaptation.** You pick a persona in the side panel (the panel calls them UX profiles). The extension captures the visible part of the tab and sends it to the model together with the page address, the first 2,000 characters of the page's HTML and the persona's description. It then injects the CSS and JavaScript that the model returns.
